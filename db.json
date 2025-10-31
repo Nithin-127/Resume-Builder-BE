@@ -1,0 +1,31 @@
+{
+  "resume": [
+    {
+      "id": "ce88",
+      "fullName": "NITHIN MANOJ",
+      "location": "Trivandrum",
+      "email": "mnithin640@gmail.com",
+      "phno": "8590620317",
+      "github": "gitlink",
+      "linkedin": "linkedin",
+      "portfolio": "portfolio",
+      "summary": "I am dev",
+      "education": "",
+      "coursename": "BCA",
+      "college": "IHRD",
+      "university": "Kerala University",
+      "year": "2025",
+      "company": "Luminar",
+      "joblocation": "TVM",
+      "duration": "6 months",
+      "jobtitle": "Intern",
+      "skills": [
+        "React",
+        "Node",
+        "Angular",
+        "Express"
+      ],
+      "title": "FULL STCK DEVELOPER"
+    }
+  ]
+}
